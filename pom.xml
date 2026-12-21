@@ -7,16 +7,39 @@
     <packaging>jar</packaging>
     <name>Globs UI</name>
     <version>5.17-SNAPSHOT</version>
+
+    <developers>
+        <developer>
+            <name>Marc Guiot</name>
+            <email>marc.guiot@free.fr</email>
+        </developer>
+    </developers>
+
     <licenses>
         <license>
             <name>Apache License</name>
             <url>https://www.apache.org/licenses/LICENSE-2.0.txt</url>
         </license>
     </licenses>
+
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <globs.version>5.17.0</globs.version>
     </properties>
+
+    <repositories>
+        <repository>
+            <id>github-globsframework</id>
+            <url>https://maven.pkg.github.com/globsframework/*</url>
+        </repository>
+    </repositories>
+
+    <scm>
+        <connection>scm:git:git@github.com:globsframework/globs-ui</connection>
+        <developerConnection>scm:git:git@github.com:globsframework/globs-ui</developerConnection>
+        <url>https://github.com/globsframework/globs-ui</url>
+  </scm>
+
     <build>
         <resources>
             <resource>
