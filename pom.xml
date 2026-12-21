@@ -2,6 +2,7 @@
     <modelVersion>4.0.0</modelVersion>
     <description>Globs in-memory repository (GlobRepository, change sets, in-memory indexes) and the code built on it,
         moved out of the Globs core.</description>
+    <url>https://globsframework.org</url>
     <groupId>org.globsframework</groupId>
     <artifactId>globs-ui</artifactId>
     <packaging>jar</packaging>
