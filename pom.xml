@@ -7,7 +7,7 @@
     <artifactId>globs-ui</artifactId>
     <packaging>jar</packaging>
     <name>Globs UI</name>
-    <version>5.17-SNAPSHOT</version>
+    <version>5.17.0</version>
 
     <developers>
         <developer>
@@ -39,6 +39,7 @@
         <connection>scm:git:git@github.com:globsframework/globs-ui</connection>
         <developerConnection>scm:git:git@github.com:globsframework/globs-ui</developerConnection>
         <url>https://github.com/globsframework/globs-ui</url>
+    <tag>5.17.0</tag>
   </scm>
 
     <profiles>
